@@ -1,0 +1,1 @@
+onie-firmware-x86_64-dell_s4048t_c2338-r0.3.27.5.0-8.bin     b9132458100c6f1911f3c803179c77bc
